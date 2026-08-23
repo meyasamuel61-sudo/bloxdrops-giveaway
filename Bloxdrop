@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloxDrops Giveaway</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">🎁 BloxDrops</div>
+    <a href="#enter" class="nav-btn">Enter Giveaway</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="badge">🎉 GIVEAWAY IS LIVE</div>
+
+      <h1>Win <span>5,000 Robux</span></h1>
+
+      <p>
+        Enter the BloxDrops giveaway for your chance to win
+        5,000 Robux.
+      </p>
+
+      <div class="countdown">
+        <div>
+          <strong id="days">00</strong>
+          <small>Days</small>
+        </div>
+        <div>
+          <strong id="hours">00</strong>
+          <small>Hours</small>
+        </div>
+        <div>
+          <strong id="minutes">00</strong>
+          <small>Minutes</small>
+        </div>
+        <div>
+          <strong id="seconds">00</strong>
+          <small>Seconds</small>
+        </div>
+      </div>
+
+      <a href="#enter" class="main-btn">Enter Now →</a>
+    </section>
+
+    <section class="steps">
+      <h2>How It Works</h2>
+
+      <div class="cards">
+        <div class="card">
+          <div class="icon">📝</div>
+          <h3>1. Enter</h3>
+          <p>Submit your Roblox username through the official entry form.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎯</div>
+          <h3>2. Selection</h3>
+          <p>Eligible entries are randomly selected after the giveaway closes.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🏆</div>
+          <h3>3. Winner</h3>
+          <p>Winners are contacted using the information provided in the entry.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="enter" class="entry-section">
+      <div class="form-box">
+        <h2>Enter the Giveaway</h2>
+        <p class="form-subtitle">
+          Only your Roblox username and contact email are required.
+        </p>
+
+        <form id="giveawayForm">
+          <label for="username">Roblox Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter your Roblox username"
+            maxlength="30"
+            required
+          >
+
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          >
+
+          <label class="checkbox">
+            <input type="checkbox" id="terms" required>
+            <span>I agree to the giveaway rules.</span>
+          </label>
+
+          <button type="submit" class="submit-btn">
+            Submit Entry
+          </button>
+        </form>
+
+        <div id="successMessage" class="success hidden">
+          ✅ Entry received! Good luck!
+        </div>
+      </div>
+    </section>
+
+    <section class="rules">
+      <h2>Giveaway Rules</h2>
+
+      <ul>
+        <li>One entry per person.</li>
+        <li>Do not submit your Roblox password.</li>
+        <li>Never share your verification or 2FA codes.</li>
+        <li>Winners will be contacted using the information supplied during entry.</li>
+        <li>The giveaway closes when the countdown reaches zero.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 BloxDrops Giveaway</p>
+    <p class="notice">
+      This website is not affiliated with or endorsed by Roblox Corporation.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
