@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b1020;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.navbar {
+  width: 100%;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #10172d;
+  border-bottom: 1px solid #242d4a;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.nav-btn,
+.main-btn,
+.submit-btn {
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  background: #6c5ce7;
+  color: white;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 12px 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px 100px;
+  background:
+    radial-gradient(circle at top, #29366c, transparent 55%),
+    #0b1020;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 50px;
+  background: #1c2647;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 8vw, 80px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #a99cff;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #c5c9d8;
+  font-size: 18px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.countdown div {
+  min-width: 85px;
+  padding: 15px;
+  background: #151d36;
+  border: 1px solid #2a3557;
+  border-radius: 12px;
+}
+
+.countdown strong {
+  display: block;
+  font-size: 30px;
+}
+
+.countdown small {
+  color: #aeb5c9;
+}
+
+.main-btn {
+  display: inline-block;
+  font-size: 17px;
+}
+
+.steps {
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.steps h2,
+.entry-section h2,
+.rules h2 {
+  font-size: 34px;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: #121a31;
+  border: 1px solid #26304d;
+  border-radius: 15px;
+  padding: 30px 20px;
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #a
